@@ -22,6 +22,23 @@ public class Day7 {
 		
 	}
 	
+	// method created by Suvarna --
+	@Test
+	public void method2()
+	{
+		
+		
+		// Expected message from the requirement
+		String expMsg ="Invalid email address";
+		
+		// Actual message ==>  take from the UI--->  Selenium method
+		String actMsg ="Invalid email addres";
+		
+		
+		Assert.assertEquals(expMsg, actMsg);
+		
+		
+	}
 	
 	
 }
