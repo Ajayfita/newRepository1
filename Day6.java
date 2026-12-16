@@ -38,6 +38,27 @@ public class Day6 {
 		
 		System.out.println("Day6  method4");
 	}
+	
+	
+	
+	
+	// create by ajay--
+	@Test
+	public void newMethodImplementation()
+	{
+		
+		
+		// Expected message from the requirement
+		String expMsg ="Invalid email address";
+		
+		// Actual message ==>  take from the UI--->  Selenium method
+		String actMsg ="Invalid email addres";
+		
+		
+		Assert.assertEquals(expMsg, actMsg);
+		
+		
+	}
 
 
 }
