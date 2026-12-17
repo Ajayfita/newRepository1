@@ -48,5 +48,16 @@ public class Day1 {
 		System.out.println("Day1  method5");
 	}
 	
+	
+	//new code on 22th Dec
+	
+		@Test
+		public void method5()
+		{
+			
+			
+			System.out.println("Day1  method5");
+		}
+		
 
 }
