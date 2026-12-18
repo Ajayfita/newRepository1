@@ -40,6 +40,13 @@ public class Day7 {
 		
 	}
 	
-	
+	//suvarna code
+	public void method()
+	{
+		
+		
+		//any code
+		
+	}
 	
 }
